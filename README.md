@@ -8,7 +8,6 @@ An unofficial beat ’em up based on the classic Japanese original video animati
 
 ## The Akihabara tape
 
-*In-universe liner notes*
 
 The theme song “Pink Colored Magic,” along with the 1997 *Magical Melee* OVA itself, was considered lost until 2025. A clerk at a secondhand electronics shop in Akihabara powered up an old VCR to test it for a customer and found a VHS cassette still inside. Its label read **マジカル・メレー／試写用** (“Magical Melee / Screening Copy”).
 
