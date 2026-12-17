@@ -2,8 +2,8 @@
 
 An unofficial beat ’em up based on the classic Japanese original video animation *Magical Melee*, featuring music and artwork from the OVA.
 
-- [Download for Windows](downloads/Magical%20Melee.exe)
-- [Download the standalone browser game](downloads/Magical%20Melee.html)
+- [Download for Windows](https://github.com/ClinamenDev/MagicalMelee/raw/refs/heads/main/downloads/Magical%20Melee.exe)
+- [Browser version](downloads/Magical%20Melee.html) (choose **Download raw file**, then open the saved HTML file).
 
 ## The Akihabara tape
 
@@ -17,9 +17,9 @@ The tape’s handwritten label says “Episode 1,” but nobody has found eviden
 
 ## Pink Colored Magic
 
-[![Open the Pink Colored Magic music video](media/pink-colored-magic-cover.jpg)](media/PINK-COLORED-MAGIC-1.mp4)
+[![Download the Pink Colored Magic music video](media/pink-colored-magic-cover.jpg)](https://github.com/ClinamenDev/MagicalMelee/raw/refs/heads/main/media/PINK-COLORED-MAGIC-1.mp4)
 
-[Open the music video (MP4)](media/PINK-COLORED-MAGIC-1.mp4)
+[Download the music video (MP4)](https://github.com/ClinamenDev/MagicalMelee/raw/refs/heads/main/media/PINK-COLORED-MAGIC-1.mp4)
 
 ![Pink Colored Magic lyric booklet with Japanese lyrics and an English translation](media/pink-colored-magic-lyrics.png)
 
