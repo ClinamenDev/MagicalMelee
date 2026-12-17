@@ -19,7 +19,7 @@ The tape’s handwritten label says “Episode 1,” but nobody has found eviden
 
 [![Watch the Pink Colored Magic music video](media/pink-colored-magic-cover.jpg)](https://clinamendev.github.io/MagicalMelee/soundtrack.html)
 
-[Watch Pink Colored Magic](https://clinamendev.github.io/MagicalMelee/soundtrack.html) · [Download the MP4](https://github.com/ClinamenDev/MagicalMelee/raw/refs/heads/main/media/PINK-COLORED-MAGIC-1.mp4)
+[Watch Pink Colored Magic](https://clinamendev.github.io/MagicalMelee/soundtrack.html) · [Download the MP4 with Japanese and English lyrics](https://github.com/ClinamenDev/MagicalMelee/raw/refs/heads/main/media/pink-colored-magic-bilingual.mp4)
 
 ![Pink Colored Magic lyric booklet with Japanese lyrics and an English translation](media/pink-colored-magic-lyrics.png)
 

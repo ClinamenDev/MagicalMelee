@@ -12,8 +12,7 @@
     main { width: min(58rem, calc(100% - 2rem)); margin: 3rem auto; }
     h1 { margin: .8rem 0 0; font-size: clamp(2rem, 6vw, 4rem); line-height: 1; }
     header p { margin: .65rem 0 1.5rem; color: #f3c8e3; }
-    video { display: block; width: 100%; aspect-ratio: 16 / 9; background: black; border: 2px solid #ff82b1; }
-    video::cue { color: #fff8ed; background: #190f20ed; }
+    video { display: block; width: min(100%, 67.8svh); aspect-ratio: 61 / 72; background: black; border: 2px solid #ff82b1; }
     a { color: #ffb1d4; text-underline-offset: .2em; }
     a:focus-visible { outline: 2px solid #ffe579; outline-offset: 4px; }
     figure { margin: 2rem 0 0; }
@@ -28,12 +27,10 @@
       <h1>Pink Colored Magic</h1>
       <p>Magical Melee OVA (1997) · Composed by Clinamen · Studio B.O.C.D.</p>
     </header>
-    <video controls playsinline preload="metadata" poster="media/pink-colored-magic-cover.jpg" aria-label="Pink Colored Magic music video">
-      <source src="media/PINK-COLORED-MAGIC-1.mp4" type="video/mp4">
-      <track kind="subtitles" src="media/pink-colored-magic.ja-en.vtt" srclang="mul" label="Japanese + English" default>
+    <video controls playsinline preload="metadata" poster="media/pink-colored-magic-poster.jpg" aria-label="Pink Colored Magic music video with Japanese and English lyrics">
+      <source src="media/pink-colored-magic-bilingual.mp4" type="video/mp4">
     </video>
-    <p>Japanese and English lyrics play together. Use the subtitle menu to turn them off.</p>
-    <p><a href="media/PINK-COLORED-MAGIC-1.mp4" download>Download the MP4</a> · <a href="media/pink-colored-magic.ja-en.vtt" download>Download bilingual subtitles</a></p>
+    <p><a href="media/pink-colored-magic-bilingual.mp4" download>Download the MP4 with Japanese and English lyrics</a></p>
     <figure>
       <a href="media/pink-colored-magic-lyrics.png">
         <img src="media/pink-colored-magic-lyrics.png" alt="Open the full-size Pink Colored Magic lyric booklet" loading="lazy">
