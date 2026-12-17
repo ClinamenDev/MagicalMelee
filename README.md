@@ -2,6 +2,7 @@
 
 An unofficial beat ’em up based on the classic Japanese original video animation *Magical Melee*, featuring music and artwork from the OVA.
 
+- [Play online](https://clinamendev.github.io/MagicalMelee/)
 - [Download for Windows](https://github.com/ClinamenDev/MagicalMelee/raw/refs/heads/main/downloads/Magical%20Melee.exe)
 - [Browser version](downloads/Magical%20Melee.html) (choose **Download raw file**, then open the saved HTML file).
 
@@ -17,15 +18,15 @@ The tape’s handwritten label says “Episode 1,” but nobody has found eviden
 
 ## Pink Colored Magic
 
-[![Download the Pink Colored Magic music video](media/pink-colored-magic-cover.jpg)](https://github.com/ClinamenDev/MagicalMelee/raw/refs/heads/main/media/PINK-COLORED-MAGIC-1.mp4)
+[![Watch the Pink Colored Magic music video](media/pink-colored-magic-cover.jpg)](https://clinamendev.github.io/MagicalMelee/soundtrack.html)
 
-[Download the music video (MP4)](https://github.com/ClinamenDev/MagicalMelee/raw/refs/heads/main/media/PINK-COLORED-MAGIC-1.mp4)
+[Watch Pink Colored Magic](https://clinamendev.github.io/MagicalMelee/soundtrack.html) · [Download the MP4](https://github.com/ClinamenDev/MagicalMelee/raw/refs/heads/main/media/PINK-COLORED-MAGIC-1.mp4)
 
 ![Pink Colored Magic lyric booklet with Japanese lyrics and an English translation](media/pink-colored-magic-lyrics.png)
 
 ## How to play
 
-Open the Windows EXE or download the standalone HTML and open it in a browser. Both builds work offline. The title menu includes a controls guide.
+Play online, open the Windows EXE, or download the standalone HTML and open it in a browser. The downloadable builds work offline. The title menu includes a controls guide.
 
 | Action | Keyboard | Controller (Xbox labels) |
 | --- | --- | --- |
